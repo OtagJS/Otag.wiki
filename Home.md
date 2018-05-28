@@ -6,7 +6,7 @@ Welcome to Otag!
 Getting Started
 -----
 ```javascript
-var Wlc='Welcome'.set('Hello name₺!',{name:'World'})
+var Wlc='Welcome'.set('Hello name$!',{name:'World'})
 Wlc.val // {name:"World"};
 
 O.ready.then(b=>b.append(Wlc)); //Append to document body
